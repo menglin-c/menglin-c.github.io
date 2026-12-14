@@ -34,7 +34,7 @@ Join us for physics-driven research!
 （三）面向毫米波通信与集成系统的新型片上超表面设计。
 
 期待有志于做前沿物理与工程交叉研究的青年才俊加入！**有意向者请将个人简历发送至 menglin@connect.hku.hk，并在邮件主题中注明姓名、拟申请职位及研究领域。**
-
+We welcome self‑motivated young talents to join us for cutting‑edge interdisciplinary research bridging physics and engineering. **If you are interested, please send your CV to menglin@connect.hku.hk, indicating your name, the position you are applying for, and your past or intended research field in the email subject.**
 
 <br>
 
